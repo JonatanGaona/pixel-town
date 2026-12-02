@@ -6,8 +6,8 @@ export function createGame(parent: HTMLElement) {
   const config: Phaser.Types.Core.GameConfig = {
     type: Phaser.AUTO,
     parent,
-    width: 800,
-    height: 600,
+    width: 640,
+    height: 360,
     backgroundColor: "#78b957",
 
     pixelArt: true,
